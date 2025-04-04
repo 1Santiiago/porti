@@ -39,18 +39,10 @@ const SkillsList = () => {
   const skills = {
     "Web Development": [
       "Single Page Applications (SPAs)",
-      "Landing pages and business websites",
+      "Landing pages e business websites",
       "Portfolio websites",
     ],
-    "Mobile Development": [
-      "Mobile-friendly web apps",
-      "React Native mobile apps",
-    ],
-    "UI/UX Design & Prototyping": [
-      "UI design with Figma & Canva",
-      "UX research & improvements",
-      "Prototyping for websites & mobile apps",
-    ],
+    "Mobile Development": ["React Native mobile apps"],
   };
 
   const toggleItem = (item: string) => {
@@ -60,7 +52,7 @@ const SkillsList = () => {
   return (
     <div className="text-left pt-3 md:pt-9">
       <h3 className="text-[var(--white)] text-3xl md:text-4xl font-semibold md:mb-6">
-        What I do?
+        O que eu faço?
       </h3>
       <ul className="space-y-4 mt-4 text-lg">
         {Object.entries(skills).map(([category, items]) => (
